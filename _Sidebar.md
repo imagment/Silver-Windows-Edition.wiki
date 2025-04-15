@@ -2,7 +2,7 @@
 - [Welcome](https://github.com/imagment/Silver-Cplusplus/wiki#welcome-to-the-silver-cplusplus-wiki)
 
 ## Cheatsheets 
-- [Silver.hpp](https://github.com/imagment/Silver-Cplusplus/wiki/Silver.hpp-Cheetsheet)
+- [Silver.hpp](https://github.com/imagment/Silver-Cplusplus/wiki/Silver.hpp-Cheatsheet)
 
 ## Structure of the engine
 - [Workspace](https://github.com/imagment/Silver-Cplusplus/wiki/Workspace)
